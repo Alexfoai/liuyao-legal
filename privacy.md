@@ -7,7 +7,7 @@
 This policy explains what the app does with your information. It covers both the English
 version and the [Chinese version](privacy-zh.md); if they conflict, the English version governs.
 
-Contact: **REPLACE-WITH-YOUR-EMAIL**
+Contact: **liuyao202612@163.com**
 
 ## 1. The short version
 
@@ -92,7 +92,7 @@ date, and material changes will be noted in the app's release notes.
 
 ## 10. Contact
 
-Questions about this policy: **REPLACE-WITH-YOUR-EMAIL**
+Questions about this policy: **liuyao202612@163.com**
 
 ---
 

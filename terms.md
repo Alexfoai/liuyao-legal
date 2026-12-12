@@ -7,7 +7,7 @@ These terms are a plain-language agreement between you and the developer of the 
 ("we", "us"). By installing or using the app you accept them. If you do not accept them,
 please uninstall the app.
 
-Contact: **REPLACE-WITH-YOUR-EMAIL**
+Contact: **liuyao202612@163.com**
 
 ## 1. What the app is
 

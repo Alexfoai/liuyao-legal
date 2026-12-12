@@ -6,7 +6,7 @@
 
 本文说明本应用如何处理你的信息。另有[英文版](privacy.md)，两版如有冲突以英文版为准。
 
-联系方式：**REPLACE-WITH-YOUR-EMAIL**
+联系方式：**liuyao202612@163.com**
 
 ## 一、一句话概括
 
@@ -80,7 +80,7 @@ Google 对这些信息的处理适用 Google 隐私权政策。
 
 ## 十、联系我们
 
-对本政策有疑问：**REPLACE-WITH-YOUR-EMAIL**
+对本政策有疑问：**liuyao202612@163.com**
 
 ---
 

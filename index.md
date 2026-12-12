@@ -11,7 +11,7 @@ Traditional Chinese divination for Android — Liuyao, Plum Blossom Numerology, 
 - [Terms of Service (English)](terms.md)
 - [服务条款（简体中文）](terms-zh.md)
 
-Contact · 联系方式：**REPLACE-WITH-YOUR-EMAIL**
+Contact · 联系方式：**liuyao202612@163.com**
 
 ---
 
