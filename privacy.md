@@ -63,11 +63,11 @@ providers named above (Google, for advertising and billing), and where the law r
 The app has no server of its own and sends no analytics or crash data of its own. If a future
 version adds a service like this, this policy will be updated first.
 
-## 6. Children
+## 6. Minors
 
-The app is not directed to children under 13, and we do not knowingly collect information
-from them. If you believe a child has used the app, contact us and we will help you remove
-local data (uninstalling the app is enough).
+The app is intended for adults aged 18 and over. It is not directed to children or
+teenagers, and we do not knowingly collect information from them. If you believe a minor
+has used the app, contact us; uninstalling the app removes all local data.
 
 ## 7. Your rights
 
